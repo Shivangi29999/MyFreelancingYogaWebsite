@@ -1,0 +1,9 @@
+- [x] Create Python virtual environment in backend folder
+- [x] Create requirements.txt with Flask, requests, flask-cors
+- [x] Create app.py with Flask app handling POST /contact, sending message to Telegram bot
+- [x] Install dependencies in virtual environment
+- [x] Run Flask server on port 5000
+- [x] Fix React className errors in Teachers.js
+- [x] Fix CORS issue for localhost:3000
+- [x] Fix Flask import issue by adding user site-packages to sys.path
+- [ ] Test contact form submission to ensure messages are sent to Telegram

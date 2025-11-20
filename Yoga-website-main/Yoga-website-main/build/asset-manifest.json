@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.47e03632.css",
+    "main.js": "/static/js/main.e31ab3e5.js",
+    "static/media/instructor2.jpg": "/static/media/instructor2.197828263b3831ed69e2.jpg",
+    "static/media/instructor1.jpg": "/static/media/instructor1.8f44cdb3703117cb4a01.jpg",
+    "index.html": "/index.html",
+    "main.47e03632.css.map": "/static/css/main.47e03632.css.map",
+    "main.e31ab3e5.js.map": "/static/js/main.e31ab3e5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.47e03632.css",
+    "static/js/main.e31ab3e5.js"
+  ]
+}
